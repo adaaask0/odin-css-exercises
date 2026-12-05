@@ -67,3 +67,35 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+/* Solution */
+
+.modal {
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.header {
+  display: flex;
+  flex-flow: row;
+  align-items: flex-start;
+}
+
+.heading {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0;
+  margin-right: auto;
+}
+
+.icon,
+.close-button {
+  flex-shrink: 0;
+}
